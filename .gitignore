@@ -1,0 +1,9 @@
+# Ignore all files by default
+*
+
+# But DO NOT ignore these files/directories
+!index.html
+!style.css
+!images/
+!essays/
+!.gitignore
