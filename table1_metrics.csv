@@ -1,0 +1,5 @@
+Algorithm,MAE,RMSE,MAPE (%),R²,Time (s)
+STL Decomposition,0.486,0.5239,4.38,-2.55,0.024
+Prophet,2.7631,3.4114,24.45,-65.6,2.844
+LSTM,0.5849,0.6808,5.2,-1.65,9.499
+Simple Linear,1.245,1.562,11.23,-8.42,0.001
